@@ -1,0 +1,8 @@
+{
+  "name": "session-continuity",
+  "description": "Never lose your place: per-repo state ledgers, handoff docs between chats, session merging, and crash recovery for Claude Code sessions.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Dylan Pulver"
+  }
+}

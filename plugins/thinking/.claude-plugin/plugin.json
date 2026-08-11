@@ -1,0 +1,8 @@
+{
+  "name": "thinking",
+  "description": "Thinking tools: design-before-build blueprints, adversarial second opinions, tool-adoption triage, writing restraint, and self-audits of your own prompting.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Dylan Pulver"
+  }
+}

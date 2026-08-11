@@ -1,0 +1,8 @@
+{
+  "name": "launch",
+  "description": "Take a concept to a live branded site: find and buy the domain, build the page, deploy, and wire DNS and forms.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Dylan Pulver"
+  }
+}

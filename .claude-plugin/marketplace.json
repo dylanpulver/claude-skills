@@ -1,0 +1,26 @@
+{
+  "name": "claude-skills",
+  "description": "A curated collection of battle-tested Claude Code skills \u2014 session continuity, PR shipping workflows, thinking tools, launch tooling, and skills-ecosystem governance.",
+  "plugins": [
+    {
+      "name": "session-continuity",
+      "source": "./plugins/session-continuity"
+    },
+    {
+      "name": "shipping",
+      "source": "./plugins/shipping"
+    },
+    {
+      "name": "thinking",
+      "source": "./plugins/thinking"
+    },
+    {
+      "name": "launch",
+      "source": "./plugins/launch"
+    },
+    {
+      "name": "meta",
+      "source": "./plugins/meta"
+    }
+  ]
+}

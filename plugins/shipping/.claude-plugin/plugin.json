@@ -1,0 +1,8 @@
+{
+  "name": "shipping",
+  "description": "PR and repo shipping workflows: launch a repo publicly, review and fix PRs, assess merge risk, shepherd merge queues, and mine codebases for improvements.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Dylan Pulver"
+  }
+}
