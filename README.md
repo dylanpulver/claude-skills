@@ -1,5 +1,7 @@
 # claude-skills
 
+[![CI](https://github.com/dylanpulver/claude-skills/actions/workflows/ci.yml/badge.svg)](https://github.com/dylanpulver/claude-skills/actions/workflows/ci.yml)
+
 The Claude Code skills I actually run every day.
 
 Not a demo pack — these were extracted from months of daily driving Claude Code across real
