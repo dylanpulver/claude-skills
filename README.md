@@ -89,3 +89,7 @@ Standalone skills that live in their own repos (and are therefore not duplicated
 ## License
 
 MIT
+
+---
+
+Built by [Dylan Pulver](https://dylanpulver.com), software engineer and entrepreneur in Toronto.
