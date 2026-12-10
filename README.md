@@ -25,6 +25,7 @@ Then install any plugin you want:
 /plugin install shipping@claude-skills
 /plugin install thinking@claude-skills
 /plugin install launch@claude-skills
+/plugin install documents@claude-skills
 /plugin install meta@claude-skills
 ```
 
@@ -68,6 +69,12 @@ Each plugin is independent — install only what you'll use.
 |---|---|
 | `domain-scout` | Finds an available, brandable domain: generates names across angles, checks whois/RDAP/DNS, screens trademark collisions, ranks |
 | `site-launch` | Concept → live landing page: buy the domain, build the page, deploy to Vercel, wire DNS, SSL, and a form backend — verified end to end |
+
+### documents — write-ups people read
+
+| Skill | What it does |
+|---|---|
+| `designed-pdf` | Turns a brief, plan or report into a designed PDF from plain HTML: fixed Letter pages, five color themes, and checks that fail the build when text runs off the page |
 
 ### meta — govern the skills ecosystem itself
 
