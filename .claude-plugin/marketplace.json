@@ -1,5 +1,8 @@
 {
   "name": "claude-skills",
+  "owner": {
+    "name": "Dylan Pulver"
+  },
   "description": "A curated collection of battle-tested Claude Code skills \u2014 session continuity, PR shipping workflows, thinking tools, launch tooling, and skills-ecosystem governance.",
   "plugins": [
     {
