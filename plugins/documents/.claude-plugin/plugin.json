@@ -1,0 +1,8 @@
+{
+  "name": "documents",
+  "description": "Turn a write-up into a designed PDF: fixed Letter pages from plain HTML, with checks that fail the build when text runs off the page.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Dylan Pulver"
+  }
+}
