@@ -25,6 +25,8 @@ if (!Array.isArray(marketplace.plugins) || marketplace.plugins.length === 0) {
   fail('marketplace.json has no plugins array');
 }
 
+if (!marketplace.owner?.name) fail('marketplace.json has no owner.name; Claude Code refuses to add it');
+
 // 2. every listed plugin dir exists with a valid plugin.json
 for (const p of marketplace.plugins ?? []) {
   const dir = join(ROOT, p.source);
